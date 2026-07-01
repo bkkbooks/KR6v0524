@@ -1,0 +1,602 @@
+canonical_identifier: bkk:krp/KR6v0524/v1
+canonical_location: https://kanripo.org/bkk/KR6v0524/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 續崇福寺志
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/GA/GA030/GA030n0031.xml
+    old_id: GA030n0031
+  edition:
+    short: bkk
+editions:
+- short: 志彙
+  label: 志彙
+  source_xml_id: wit.orig
+- short: GA
+assets:
+  parts:
+  - {seq: 0, filename: KR6v0524_000.yaml, hash: 'sha256:2973a4b27f9bf3ce272671fe01da6272ff76028695d8d2ce9da95b0b48e520fc'}
+  - {seq: 1, filename: KR6v0524_001.yaml, hash: 'sha256:7cd6dd43be97f42f2c56ac3b9576f8cea9e2f09897606dd8697b392600f686f6'}
+  - {seq: 2, filename: KR6v0524_002.yaml, hash: 'sha256:44c37eb31f36501d44b2d163be9add35c5ce462cf90419dadc4e5d413dd249df'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6v0524_000.markers.yaml, hash: 'sha256:47e15b57a320505b9dc9b4fff86db461fc0fc02363742c33ea19a97dd5536ff5'}
+  - {seq: 1, role: markers, filename: assets/KR6v0524_001.markers.yaml, hash: 'sha256:d52ef9c23da72479acdde944cd888221f97f48b3857f6d9fc759fa867767158c'}
+  - {seq: 2, role: markers, filename: assets/KR6v0524_002.markers.yaml, hash: 'sha256:9116bf390d7e6c0a8456525722069bd096aa77b97a89436a53ca895851656b96'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6v0524_GA_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 叙
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0524_GA_000-mulu-2
+    span:
+    - front
+    - 297
+    - 297
+  label: 凡例
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0524_GA_001-juan-start
+    span:
+    - body
+    - 0
+    - 1496
+  label: 續崇福寺志
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0524_GA_001-mulu-1
+    span:
+    - body
+    - 14
+    - 14
+  label: 住持
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0524_GA_001-mulu-2
+    span:
+    - body
+    - 16
+    - 16
+  label: 概述
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0524_GA_001-mulu-3
+    span:
+    - body
+    - 59
+    - 59
+  label: 超倫和尚
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0524_GA_001-mulu-4
+    span:
+    - body
+    - 71
+    - 71
+  label: 興山和尚
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0524_GA_001-mulu-5
+    span:
+    - body
+    - 95
+    - 95
+  label: 省方勝和尚
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0524_GA_001-mulu-6
+    span:
+    - body
+    - 148
+    - 148
+  label: 不凡和尚
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0524_GA_001-mulu-7
+    span:
+    - body
+    - 172
+    - 172
+  label: 懋成藴和尚
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0524_GA_001-mulu-8
+    span:
+    - body
+    - 264
+    - 264
+  label: 清修和尚
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0524_GA_001-mulu-9
+    span:
+    - body
+    - 276
+    - 276
+  label: 明海和尚
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0524_GA_001-mulu-10
+    span:
+    - body
+    - 303
+    - 303
+  label: 普亮林和尚
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0524_GA_001-mulu-11
+    span:
+    - body
+    - 340
+    - 340
+  label: 祖峯安和尚
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0524_GA_001-mulu-12
+    span:
+    - body
+    - 361
+    - 361
+  label: 檀護
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0524_GA_001-mulu-13
+    span:
+    - body
+    - 363
+    - 363
+  label: 朱朗齋
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0524_GA_001-mulu-14
+    span:
+    - body
+    - 403
+    - 403
+  label: 沈漢章
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0524_GA_001-mulu-15
+    span:
+    - body
+    - 439
+    - 439
+  label: 戴友聖
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0524_GA_001-mulu-16
+    span:
+    - body
+    - 473
+    - 473
+  label: 屠舜豐　鄭漢良　顧鳳山　葉聖傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0524_GA_001-mulu-17
+    span:
+    - body
+    - 500
+    - 500
+  label: 姚關氏
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0524_GA_001-mulu-18
+    span:
+    - body
+    - 514
+    - 514
+  label: 蔣關氏　蔣氏女
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0524_GA_001-mulu-19
+    span:
+    - body
+    - 525
+    - 525
+  label: 嘉本師
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0524_GA_001-mulu-20
+    span:
+    - body
+    - 542
+    - 542
+  label: 吳載川　沈桐谷　葉治元
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0524_GA_001-mulu-21
+    span:
+    - body
+    - 574
+    - 574
+  label: 郭勝芝
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0524_GA_001-mulu-22
+    span:
+    - body
+    - 585
+    - 585
+  label: 顧得序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0524_GA_001-mulu-23
+    span:
+    - body
+    - 599
+    - 599
+  label: 濮兆祥　李繼隆　戴西庚　翟襄武　馮應仁
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0524_GA_001-mulu-24
+    span:
+    - body
+    - 632
+    - 632
+  label: 先君子萊山公
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0524_GA_001-mulu-25
+    span:
+    - body
+    - 671
+    - 671
+  label: 事實
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0524_GA_001-mulu-26
+    span:
+    - body
+    - 673
+    - 673
+  label: 新建普同塔地
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0524_GA_001-mulu-27
+    span:
+    - body
+    - 746
+    - 746
+  label: 七家河地
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0524_GA_001-mulu-28
+    span:
+    - body
+    - 817
+    - 817
+  label: 李杏村處士塜
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0524_GA_001-mulu-29
+    span:
+    - body
+    - 845
+    - 845
+  label: 野航戶糧
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0524_GA_001-mulu-30
+    span:
+    - body
+    - 882
+    - 882
+  label: 關帝殿門外大樟樹公議禁碑
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0524_GA_002-juan-start
+    span:
+    - body
+    - 0
+    - 1847
+  label: 續崇福寺志
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0524_GA_002-mulu-1
+    span:
+    - body
+    - 7
+    - 7
+  label: 詩
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0524_GA_002-mulu-2
+    span:
+    - body
+    - 8
+    - 8
+  label: 觀水月居即題寺壁
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0524_GA_002-mulu-3
+    span:
+    - body
+    - 95
+    - 95
+  label: 懋成上人招飲
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0524_GA_002-mulu-4
+    span:
+    - body
+    - 200
+    - 200
+  label: 贈崇福寺懋成和尚
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0524_GA_002-mulu-5
+    span:
+    - body
+    - 396
+    - 396
+  label: 過崇福寺題壁二首
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0524_GA_002-mulu-6
+    span:
+    - body
+    - 474
+    - 474
+  label: 遊崇福寺
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0524_GA_002-mulu-7
+    span:
+    - body
+    - 530
+    - 530
+  label: 聞崇福寺鐘聲
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0524_GA_002-mulu-8
+    span:
+    - body
+    - 576
+    - 576
+  label: 水月居感懷
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0524_GA_002-mulu-9
+    span:
+    - body
+    - 621
+    - 621
+  label: 贈懋公
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0524_GA_002-mulu-10
+    span:
+    - body
+    - 664
+    - 664
+  label: 經崇福寺
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0524_GA_002-mulu-11
+    span:
+    - body
+    - 729
+    - 729
+  label: 懋成上人招飲水月居二首
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0524_GA_002-mulu-12
+    span:
+    - body
+    - 878
+    - 878
+  label: 懋成上人主講有年固辭退息即席賦贈用證道心
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0524_GA_002-mulu-13
+    span:
+    - body
+    - 970
+    - 970
+  label: 崇福寺
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0524_GA_002-mulu-14
+    span:
+    - body
+    - 1020
+    - 1020
+  label: 游崇福寺
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0524_GA_002-mulu-15
+    span:
+    - body
+    - 1059
+    - 1059
+  label: 余與懋成和尚頗有山水之癖作此以贈
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0524_GA_002-mulu-16
+    span:
+    - body
+    - 1103
+    - 1103
+  label: 偕友游崇福寺
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0524_GA_002-mulu-17
+    span:
+    - body
+    - 1172
+    - 1172
+  label: 崇福寺訪懋成和尚不值
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0524_GA_002-mulu-18
+    span:
+    - body
+    - 1228
+    - 1228
+  label: 東郊晚步
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0524_GA_002-mulu-19
+    span:
+    - body
+    - 1266
+    - 1266
+  label: 偕友至水月居友問水月當作何解因口占一絕
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0524_GA_002-mulu-20
+    span:
+    - body
+    - 1321
+    - 1321
+  label: 懋成上人力止斫伐樟樹作此以贈
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0524_GA_002-mulu-21
+    span:
+    - body
+    - 1441
+    - 1441
+  label: 贈懋公
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0524_GA_002-mulu-22
+    span:
+    - body
+    - 1571
+    - 1571
+  label: 崇福寺訪懋成上人二首
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0524_GA_002-mulu-23
+    span:
+    - body
+    - 1641
+    - 1641
+  label: 後跋
+  type: mulu
+  level: 1
+hash: sha256:8dd88023fd34212b843a4f01a33a917c2bbe14c9d7f16e40ea1fec3c78309c1a
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
